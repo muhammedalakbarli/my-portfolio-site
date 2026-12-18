@@ -1,0 +1,16 @@
+# Old URLs from the previous site structure
+/pages/projects.html      /work/          301!
+/pages/projects           /work/          301!
+/pages/about.html         /about/         301!
+/pages/about              /about/         301!
+/pages/blogs.html         /writing/       301!
+/pages/blogs              /writing/       301!
+/pages/certificates.html  /certificates/  301!
+/pages/certificates       /certificates/  301!
+/pages/contact.html       /contact/       301!
+/pages/contact            /contact/       301!
+/pages/*                  /               301!
+/projects                 /work/          301
+/blog                     /writing/       301
+/blogs                    /writing/       301
+/cv                       /assets/cv.pdf  302
