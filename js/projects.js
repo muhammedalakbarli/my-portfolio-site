@@ -31,8 +31,8 @@ const PROJECTS = [
   },
   {
     name:   "SIHA — UAV AI Vision System",
-    desc:   "Real-time computer-vision system for drones: object detection, HUD overlay, target tracking, geofencing, and MAVLink ground-control integration.",
-    tags:   ["Python", "Computer Vision", "OpenCV", "MAVLink", "Docker"],
+    desc:   "UAV vision system and ground-control station: YOLOv8 object detection, CSRT/KCF target tracking, pixel-to-GPS target localisation, ray-casting geofence and MAVLink integration.",
+    tags:   ["Python", "YOLOv8", "OpenCV", "MAVLink", "PyQt6"],
     github: "https://github.com/muhammedalakbarli/SIHA",
     live:   null,
     star:   true
@@ -44,6 +44,22 @@ const PROJECTS = [
     github: "https://github.com/muhammedalakbarli/cvault",
     live:   null,
     star:   true
+  },
+  {
+    name:   "Library Booking System — Karabakh University",
+    desc:   "Booking system for the Karabakh University library: individual reading rooms, laptops and adapters. Step-by-step booking with QR check-in, role-based admin panel (super admin / supervisor) and usage reports with Excel export.",
+    tags:   ["Next.js", "TypeScript", "Prisma", "PostgreSQL", "Tailwind CSS"],
+    github: "https://github.com/muhammedalakbarli/kitabxana-rezervasiya",
+    live:   "https://kitabxana-rezervasiya-spyi.vercel.app",
+    star:   false
+  },
+  {
+    name:   "Qartal — Chess Engine",
+    desc:   "UCI chess engine written from scratch in C++20: PEXT bitboards, PVS search with Lazy SMP and an NNUE evaluation trained on self-play; solves 278/300 WAC tactics. In development.",
+    tags:   ["C++20", "NNUE", "UCI", "Search algorithms"],
+    github: null,
+    live:   null,
+    star:   false
   },
   {
     name:   "RocketShield — Air Defense Simulation",
